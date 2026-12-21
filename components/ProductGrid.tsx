@@ -85,7 +85,7 @@ export default function ProductGrid() {
           onClick={() => setSelected(null)}
         >
           <div
-            className="bg-card border border-border w-full max-w-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-2"
+            className="bg-card border border-border w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl grid grid-cols-1 md:grid-cols-2"
             onClick={(e) => e.stopPropagation()}
             role="dialog"
             aria-modal="true"

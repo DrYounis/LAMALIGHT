@@ -108,7 +108,7 @@ export default function Hero() {
         </p>
 
         {/* Primary & Secondary CTAs */}
-        <div className="flex flex-wrap items-center justify-center gap-3 mb-8">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 mb-8 max-w-md sm:max-w-none mx-auto">
           <Link
             href="#shop"
             className="inline-flex items-center justify-center bg-gold text-[#4A220A] font-semibold px-8 py-3.5

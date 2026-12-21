@@ -67,10 +67,10 @@ export default function CandleAcademy() {
           <span className="text-xs font-bold text-rust">{progressPct}%</span>
         </div>
 
-        {/* Main Studio Layout: Left/Top Lesson Selector + Right/Bottom Video & Guide Stage */}
+        {/* Main Studio Layout: Swipeable strip on mobile + sidebar on desktop */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          {/* 10-Subject Curriculum List */}
-          <div className="lg:col-span-5 space-y-2 max-h-[680px] overflow-y-auto pe-1">
+          {/* 10-Subject Curriculum Selector */}
+          <div className="lg:col-span-5 flex lg:flex-col gap-2 overflow-x-auto lg:overflow-x-visible lg:max-h-[680px] lg:overflow-y-auto pb-2 lg:pb-0 lg:pe-1 snap-x">
             {CANDLE_LESSONS.map((lesson) => {
               const isActive = lesson.id === activeLesson.id;
               const isDone = completedIds.includes(lesson.id);
@@ -78,7 +78,7 @@ export default function CandleAcademy() {
                 <button
                   key={lesson.id}
                   onClick={() => setActiveLesson(lesson)}
-                  className={`w-full text-start p-3.5 border transition-all cursor-pointer flex items-start gap-3
+                  className={`min-w-[235px] sm:min-w-[260px] lg:min-w-0 lg:w-full snap-start shrink-0 text-start p-3.5 border transition-all cursor-pointer flex items-start gap-3
                               ${
                                 isActive
                                   ? 'bg-card border-rust shadow-[0_6px_20px_rgba(131,66,26,0.12)]'
