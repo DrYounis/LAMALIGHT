@@ -27,10 +27,17 @@ export default function ProductCard({ product, onInspect }: Props) {
     setTimeout(() => setAdded(false), 1200);
   };
 
+  const isGourmandNew = product.category === 'gourmand';
+
   return (
     <article
-      className="group bg-card border border-border/80 overflow-hidden transition-all duration-300
-                 hover:shadow-[0_18px_40px_rgba(131,66,26,0.14)] hover:-translate-y-1.5 flex flex-col h-full"
+      className={`group bg-card border overflow-hidden transition-all duration-300
+                 hover:shadow-[0_18px_40px_rgba(131,66,26,0.16)] hover:-translate-y-1.5 flex flex-col h-full
+                 ${
+                   isGourmandNew
+                     ? 'border-gold/80 shadow-[0_10px_28px_rgba(234,171,66,0.18)] ring-1 ring-gold/30'
+                     : 'border-border/80'
+                 }`}
     >
       {/* Image */}
       <div className="relative aspect-[4/3] overflow-hidden bg-paper-mid">

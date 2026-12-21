@@ -15,6 +15,7 @@ import { formatSAR } from '@/lib/vat';
 
 const CATEGORIES: { id: ProductCategory; en: string; ar: string }[] = [
   { id: 'all', en: 'All Candles', ar: 'جميع الشموع' },
+  { id: 'gourmand', en: 'Dessert & Gourmand', ar: 'شموع الحلويات' },
   { id: 'floral', en: 'Botanical & Floral', ar: 'زهرية ونباتية' },
   { id: 'custom', en: 'Personalized', ar: 'مخصّصة بالاسم' },
   { id: 'gifts', en: 'Gift Boxes', ar: 'صناديق الإهداء' },

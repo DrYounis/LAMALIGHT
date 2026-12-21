@@ -38,7 +38,7 @@ const cairo = Cairo({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://lamalight.vercel.app'),
+  metadataBase: new URL('https://www.lamalight.art'),
   title: 'Lamalight — Handcrafted Soy Wax Candles & Candle Academy',
   description:
     'Hand-poured soy wax candles crafted in Hail, Saudi Arabia, plus 10 home candle-making lessons with custom motion-graphics videos. شحن لجميع مناطق السعودية.',
