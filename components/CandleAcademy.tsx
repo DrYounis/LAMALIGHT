@@ -115,22 +115,40 @@ export default function CandleAcademy() {
             })}
           </div>
 
-          {/* Active Lesson Stage: Motion-Graphics Video + Steps + Curated Links */}
+          {/* Active Lesson Stage: Portrait TikTok Reel Player + Steps + Curated Links */}
           <div className="lg:col-span-7 bg-card border border-border overflow-hidden shadow-lg">
-            {/* Video Player */}
-            <div className="relative bg-[#140D08] aspect-video w-full overflow-hidden">
-              <video
-                key={activeLesson.videoUrl}
-                src={activeLesson.videoUrl}
-                poster={activeLesson.posterUrl}
-                controls
-                playsInline
-                preload="metadata"
-                className="w-full h-full object-contain"
-              />
-              <div className="absolute top-3 start-3 pointer-events-none bg-black/65 backdrop-blur-sm text-gold text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 border border-gold/30">
-                {isAr ? `درس ${activeLesson.code} • موشن جرافيك` : `Lesson ${activeLesson.code} • Motion Graphics`}
+            {/* Portrait 9:16 TikTok Video Stage */}
+            <div className="relative bg-[#140D08] py-4 px-4 flex flex-col items-center justify-center border-b border-border">
+              <div className="relative w-full max-w-[300px] sm:max-w-[320px] aspect-[9/16] rounded-xl overflow-hidden shadow-2xl border border-gold/30 bg-black">
+                <video
+                  key={activeLesson.videoUrl}
+                  src={activeLesson.videoUrl}
+                  poster={activeLesson.posterUrl}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute top-3 start-3 pointer-events-none bg-black/70 backdrop-blur-sm text-gold text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 border border-gold/30 rounded-full">
+                  {isAr ? `درس ${activeLesson.code} • 9:16 تيك توك` : `Lesson ${activeLesson.code} • 9:16 TikTok`}
+                </div>
               </div>
+
+              {/* Direct TikTok Follow & Order via DM CTA */}
+              <a
+                href="https://www.tiktok.com/@lamalight"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3.5 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold text-[#4A220A]
+                           text-xs font-bold tracking-wide no-underline hover:bg-amber transition-colors shadow-md"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+                </svg>
+                <span>
+                  {isAr ? 'تابعي @lamalight واطلبي عبر رسائل تيك توك' : 'Follow @lamalight • Order via TikTok DM'}
+                </span>
+              </a>
             </div>
 
             {/* Lesson Details */}
