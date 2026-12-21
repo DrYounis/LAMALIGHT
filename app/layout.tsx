@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import { Parisienne, Playfair_Display, Inter } from 'next/font/google';
+import { Parisienne, Playfair_Display, Inter, Cairo, Amiri } from 'next/font/google';
 import './globals.css';
 
 /* ================================================================
-   Fonts — Parisienne (script), Playfair Display (headings), Inter (body)
+   Fonts — EN (Parisienne, Playfair Display, Inter) + AR (Amiri, Cairo)
    ================================================================ */
 const parisienne = Parisienne({
   weight: '400',
@@ -24,25 +24,32 @@ const inter = Inter({
   display: 'swap',
 });
 
-/* ================================================================
-   Metadata
-   ================================================================ */
+const amiri = Amiri({
+  weight: ['400', '700'],
+  subsets: ['arabic'],
+  variable: '--font-ar-heading',
+  display: 'swap',
+});
+
+const cairo = Cairo({
+  subsets: ['arabic'],
+  variable: '--font-ar-sans',
+  display: 'swap',
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://lamalight.vercel.app'),
-  title: 'LamaLight — Handcrafted Aromatic Blends',
+  title: 'Lamalight — Handcrafted Soy Wax Candles & Candle Academy',
   description:
-    'Hand-poured soy wax candles, crafted with care for a warm home. Minimalist scents, natural ingredients. شحن لجميع مناطق السعودية.',
+    'Hand-poured soy wax candles crafted in Hail, Saudi Arabia, plus 10 home candle-making lessons with custom motion-graphics videos. شحن لجميع مناطق السعودية.',
   openGraph: {
-    title: 'LamaLight — Handcrafted Aromatic Blends',
+    title: 'Lamalight — Handcrafted Aromatic Blends',
     description:
-      'Hand-poured soy wax candles. Natural soy wax, minimal scents, Saudi shipping.',
+      'Hand-poured soy wax candles & interactive 10-lesson home candle-making academy.',
     images: ['/lamalight-logo-transparent.png'],
   },
 };
 
-/* ================================================================
-   Root Layout — RTL-ready, fonts injected via CSS variables
-   ================================================================ */
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -52,9 +59,9 @@ export default function RootLayout({
     <html
       lang="en"
       dir="ltr"
-      className={`${parisienne.variable} ${playfairDisplay.variable} ${inter.variable} h-full antialiased scroll-smooth`}
+      className={`${parisienne.variable} ${playfairDisplay.variable} ${inter.variable} ${amiri.variable} ${cairo.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col bg-paper text-bronze font-sans">
+      <body className="min-h-full flex flex-col bg-paper text-bronze font-sans transition-colors duration-500">
         {children}
       </body>
     </html>

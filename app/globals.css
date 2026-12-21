@@ -1,63 +1,106 @@
 @import "tailwindcss";
 
 /* ================================================================
-   LamaLight Brand Design Tokens — sampled from the logo
-   Tailwind v4 @theme syntax
+   Lamalight Brand Design Tokens — Sunlit Atelier + Candlelight Evening
    ================================================================ */
+:root {
+  --surface-paper:       #F4EDE0;
+  --surface-paper-mid:   #FCF9F2;
+  --surface-card:        #FFFFFF;
+  --surface-paper-deep:  #B8A992;
+  --ink-rust:            #83421A;
+  --ink-rust-deep:       #663010;
+  --ink-bronze:          #5A4120;
+  --ink-muted:           #8C7756;
+  --accent-gold:         #EAAB42;
+  --accent-amber:        #CE9B40;
+  --accent-glow:         #FEF1C7;
+  --accent-copper:       #C58F6B;
+  --line-border:         #E2D2B8;
+}
+
+html[data-theme="candlelight"] {
+  --surface-paper:       #16100B;
+  --surface-paper-mid:   #211710;
+  --surface-card:        #261B13;
+  --surface-paper-deep:  #4A3625;
+  --ink-rust:            #F2B957;
+  --ink-rust-deep:       #FFD58A;
+  --ink-bronze:          #E8DAC6;
+  --ink-muted:           #B9A385;
+  --accent-gold:         #F0B243;
+  --accent-amber:        #D6952B;
+  --accent-glow:         #4A3114;
+  --accent-copper:       #D89B6C;
+  --line-border:         #3E2D1F;
+}
+
 @theme inline {
-  /* ---- Brand palette ---- */
-  --color-rust:         #83421A;
-  --color-rust-deep:    #6B3512;
-  --color-bronze:       #6F532B;
-  --color-gold:         #EAAB42;
-  --color-amber:        #CE9B40;
-  --color-glow:         #FEF1C7;
-  --color-copper:       #C58F6B;
-  --color-paper:        #F2EBDC;
-  --color-paper-mid:    #FCF8EF;
-  --color-paper-deep:   #B8A992;
-  --color-text-muted:   #93805F;
-  --color-border:       #E0CFB4;
+  --color-rust:         var(--ink-rust);
+  --color-rust-deep:    var(--ink-rust-deep);
+  --color-bronze:       var(--ink-bronze);
+  --color-gold:         var(--accent-gold);
+  --color-amber:        var(--accent-amber);
+  --color-glow:         var(--accent-glow);
+  --color-copper:       var(--accent-copper);
+  --color-paper:        var(--surface-paper);
+  --color-paper-mid:    var(--surface-paper-mid);
+  --color-card:         var(--surface-card);
+  --color-paper-deep:   var(--surface-paper-deep);
+  --color-text-muted:   var(--ink-muted);
+  --color-border:       var(--line-border);
 
-  /* ---- Font families ---- */
-  --font-script: 'Parisienne', cursive;
-  --font-heading: 'Playfair Display', Georgia, serif;
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-script: var(--font-script), 'Parisienne', cursive;
+  --font-heading: var(--font-heading), 'Playfair Display', Georgia, serif;
+  --font-sans: var(--font-sans), 'Inter', ui-sans-serif, system-ui, sans-serif;
 
-  /* ---- Animations ---- */
   --animate-fade-in: fade-in 0.7s ease forwards;
   --animate-candle-flicker: candle-flicker 4s ease-in-out infinite;
+  --animate-ember-float: ember-float 7s ease-in-out infinite;
+}
+
+/* Arabic typography automatically switches when html[lang="ar"] */
+html[lang="ar"] body {
+  font-family: var(--font-ar-sans), 'Cairo', sans-serif;
+}
+html[lang="ar"] .font-heading,
+html[lang="ar"] .font-script {
+  font-family: var(--font-ar-heading), 'Amiri', serif;
+  letter-spacing: 0 !important;
 }
 
 /* ================================================================
    Keyframes
    ================================================================ */
 @keyframes fade-in {
-  from { opacity: 0; transform: translateY(20px); }
+  from { opacity: 0; transform: translateY(18px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes candle-flicker {
-  0%, 100% { filter: drop-shadow(0 0 12px rgba(234,171,66,0.55)) drop-shadow(0 0 24px rgba(234,171,66,0.25)); }
-  25%      { filter: drop-shadow(0 0 18px rgba(234,171,66,0.7))  drop-shadow(0 0 36px rgba(234,171,66,0.35)); }
-  50%      { filter: drop-shadow(0 0 10px rgba(234,171,66,0.45)) drop-shadow(0 0 20px rgba(234,171,66,0.2));  }
-  75%      { filter: drop-shadow(0 0 20px rgba(234,171,66,0.65)) drop-shadow(0 0 32px rgba(234,171,66,0.3));  }
+  0%, 100% { filter: drop-shadow(0 0 12px rgba(234,171,66,0.55)) drop-shadow(0 0 26px rgba(234,171,66,0.28)); transform: scale(1); }
+  25%      { filter: drop-shadow(0 0 18px rgba(234,171,66,0.75)) drop-shadow(0 0 38px rgba(234,171,66,0.38)); transform: scale(1.015); }
+  50%      { filter: drop-shadow(0 0 10px rgba(234,171,66,0.45)) drop-shadow(0 0 20px rgba(234,171,66,0.22)); transform: scale(0.99); }
+  75%      { filter: drop-shadow(0 0 20px rgba(234,171,66,0.68)) drop-shadow(0 0 34px rgba(234,171,66,0.32)); transform: scale(1.01); }
+}
+
+@keyframes ember-float {
+  0%   { transform: translateY(0) translateX(0) scale(0.8); opacity: 0; }
+  20%  { opacity: 0.75; }
+  80%  { opacity: 0.4; }
+  100% { transform: translateY(-90px) translateX(14px) scale(1.2); opacity: 0; }
 }
 
 /* ================================================================
    Base
    ================================================================ */
 body {
-  background-color: var(--color-paper);
-  color: var(--color-bronze);
-  font-family: var(--font-sans);
+  background-color: var(--surface-paper);
+  color: var(--ink-bronze);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* ================================================================
-   Apple Pay button
-   ================================================================ */
 .apple-pay-button {
   -webkit-appearance: -apple-pay-button;
   -apple-pay-button-type: plain;
@@ -68,19 +111,18 @@ body {
 }
 
 /* ================================================================
-   Scroll-reveal utility
+   Scroll-reveal utility (used with Reveal component)
    ================================================================ */
 .reveal {
   opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(22px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
 }
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* Respect reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   .reveal {
     opacity: 1;

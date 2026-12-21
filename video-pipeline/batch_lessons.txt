@@ -1,0 +1,12 @@
+# Lamalight Candle Academy — Motion Graphics Story & Timing Sheet
+# Format: CODE | EN_TITLE | AR_TITLE | KEY_METRIC | EN_SUBTITLE | AR_SUBTITLE
+01 | Choosing Your Wax | اختيار الشمع المناسب | 49-55°C Soy Melt | Compare Coconut, Soy & Beeswax melt points | مقارنة درجات انصهار شمع جوز الهند والصويا والنحل
+02 | Double-Boiler Setup | تجهيز الحمام المائي | Indirect Heat | Gentle simmering water melts wax safely | تسخين غير مباشر بالماء الهادئ دون حرق الشمع
+03 | The 0.86 Wax Formula | معادلة وزن الشمع | Water x 0.86 | 200g water x 0.86 = 172g soy wax flakes | 200 جم ماء × 0.86 = 172 جم رقائق صويا
+04 | Wick Sizing Mastery | اختيار مقاس الفتيل | Match Jar Width | Right wick creates a clean edge-to-edge pool | الفتيل المناسب يمنع النفق والدخان الأسود
+05 | Fragrance Load 6-10% | نسبة الزيت العطري | 16g per 200g | Add 8% fragrance oil & stir gently 2 min | أضيفي 8% عطر وقلّبي بهدوء لمدة دقيقتين
+06 | Golden Temperatures | درجات الحرارة الذهبية | 85°C -> 57°C | Bind scent at 85°C, pour silky at 57°C | المزج عند 85°م والصب الحريري عند 57°م
+07 | Pour & Slow Cooling | الصب والتبريد البطيء | 22°C Calm Room | Warm glass & steady center pour stop wet spots | تدفئة الزجاج والصب المتزن تمنع البقع الرطبة
+08 | Curing & First Burn | التعتيق والإشعال الأول | 14 Days • 6 mm | Cure 14 days for strong throw; trim wick 6 mm | عتّقي الشمعة 14 يومًا وقصّي الفتيل إلى 6 مم
+09 | Fix Sinkholes & Flaws | علاج الفجوات والعيوب | Poke & Heat Gun | Relief hole + low heat gun smooths the top | ثقب تنفيس وتمرير مجفف الحرارة يسوّيان السطح
+10 | Safe Floral Candles | الشموع الزهرية الآمنة | 2 cm Safe Zone | Double-glass barrier locks roses away from flame | الزجاج المزدوج يعزل الزهور تمامًا عن اللهب
