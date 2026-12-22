@@ -40,6 +40,28 @@ export interface Review {
 
 export const PRODUCTS: Product[] = [
   {
+    id: 6,
+    name: 'Strawberry Vanilla',
+    nameAr: 'شمعة الفراولة والفانيليا',
+    scent: 'Hand-piped whipped vanilla wax topped with sculpted strawberries & chocolate',
+    scentAr: 'شمع صويا مخفوق يدويًا بعبق الفانيليا ومزيّن بقطع الفراولة والشوكولاتة',
+    description:
+      'A decadent double-wick pâtisserie candle hand-piped with fluffy whipped soy wax, crowned with sculpted wax strawberries and rich chocolate chunks. Looks like a Parisian dessert and fills your space with cozy, creamy warmth.',
+    descriptionAr:
+      'شمعة حلويات فاخرة بفتيلين قطنيين، مصبوبة ومخفوقة يدويًا من شمع الصويا الكريمي ومزيّنة بقطع الفراولة والشوكولاتة المنحوتة. تمنح منزلكِ دفئًا ناعمًا ورائحة فانيليا شهيّة تدوم طويلًا.',
+    price: 67,
+    image: '/images/strawberry-vanilla-candle.jpg',
+    category: 'gourmand',
+    burnHours: 48,
+    weightGrams: 310,
+    badge: { en: 'New • Double Wick', ar: 'جديد • فتيل مزدوج' },
+    notes: {
+      top: { en: 'Sun-Ripened Strawberry & Whipped Cream', ar: 'فراولة ناضجة وكريمة مخفوقة' },
+      heart: { en: 'Madagascar Vanilla Bean & Cocoa Butter', ar: 'فانيليا مدغشقر وزبدة الكاكاو' },
+      base: { en: 'Caramelized Sugar & Soft Musk', ar: 'سكر مكرمل دافئ ومسك ناعم' },
+    },
+  },
+  {
     id: 1,
     name: 'Rose Bouquet Candle',
     nameAr: 'شمعة باقة الورد',
@@ -145,28 +167,6 @@ export const PRODUCTS: Product[] = [
       top: { en: 'Saffron & Pink Pepper', ar: 'زعفران وفلفل وردي' },
       heart: { en: 'Damask Rose & Oud Wood', ar: 'ورد دمشقي وخشب العود' },
       base: { en: 'Golden Amber & Honey', ar: 'عنبر ذهبي وعسل' },
-    },
-  },
-  {
-    id: 6,
-    name: 'Strawberry Vanilla',
-    nameAr: 'شمعة الفراولة والفانيليا',
-    scent: 'Hand-piped whipped vanilla wax topped with sculpted strawberries & chocolate',
-    scentAr: 'شمع صويا مخفوق يدويًا بعبق الفانيليا ومزيّن بقطع الفراولة والشوكولاتة',
-    description:
-      'A decadent double-wick pâtisserie candle hand-piped with fluffy whipped soy wax, crowned with sculpted wax strawberries and rich chocolate chunks. Looks like a Parisian dessert and fills your space with cozy, creamy warmth.',
-    descriptionAr:
-      'شمعة حلويات فاخرة بفتيلين قطنيين، مصبوبة ومخفوقة يدويًا من شمع الصويا الكريمي ومزيّنة بقطع الفراولة والشوكولاتة المنحوتة. تمنح منزلكِ دفئًا ناعمًا ورائحة فانيليا شهيّة تدوم طويلًا.',
-    price: 100,
-    image: '/images/strawberry-vanilla-candle.jpg',
-    category: 'gourmand',
-    burnHours: 48,
-    weightGrams: 310,
-    badge: { en: 'New • Double Wick', ar: 'جديد • فتيل مزدوج' },
-    notes: {
-      top: { en: 'Sun-Ripened Strawberry & Whipped Cream', ar: 'فراولة ناضجة وكريمة مخفوقة' },
-      heart: { en: 'Madagascar Vanilla Bean & Cocoa Butter', ar: 'فانيليا مدغشقر وزبدة الكاكاو' },
-      base: { en: 'Caramelized Sugar & Soft Musk', ar: 'سكر مكرمل دافئ ومسك ناعم' },
     },
   },
 ];
