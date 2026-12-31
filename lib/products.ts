@@ -98,18 +98,18 @@ export const PRODUCTS: Product[] = [
     id: 3,
     name: 'Personalized Candle',
     nameAr: 'شمعتك الخاصة',
-    scent: 'Custom brass name-tag candle — صممي شمعتك',
-    scentAr: 'شمعة بقطعة نحاسية محفورة بالاسم — صمّمي شمعتك',
+    scent: 'Your name in English, written in wax — صممي شمعتك',
+    scentAr: 'اسمكِ بالإنجليزية مكتوب بالشمع فوق الشمعة — صمّمي شمعتك',
     description:
-      'Bespoke soy wax candle finished with a hand-stamped brass nameplate. Ideal for weddings, Eid gifting, and memorable keepsakes.',
+      'Bespoke soy wax candle with the name you choose, handwritten in English in wax on top of the candle. Ideal for weddings, Eid gifting, and memorable keepsakes.',
     descriptionAr:
-      'شمعة صويا مُعدّة خصيصًا مع لوحة نحاسية تحمل الاسم الذي تختارينه؛ هدية مثالية للمناسبات والأعياد والذكريات الخاصة.',
+      'شمعة صويا مُعدّة خصيصًا، نكتب عليها الاسم الذي تختارينه بالإنجليزية بحروف من الشمع؛ هدية مثالية للمناسبات والأعياد والذكريات الخاصة.',
     price: 95,
     image: '/images/personalized-candle.jpg',
     category: 'custom',
     burnHours: 38,
     weightGrams: 220,
-    badge: { en: 'Custom Engraved', ar: 'حفر خاص بالاسم' },
+    badge: { en: 'Your Name in Wax', ar: 'اسمكِ بالشمع' },
     notes: {
       top: { en: 'Warm Fig & Cardamom', ar: 'تين دافئ وهيل' },
       heart: { en: 'Cashmere Blossom', ar: 'زهر الكشمير' },
