@@ -3,7 +3,6 @@ import Hero from '@/components/Hero';
 import ProductGrid from '@/components/ProductGrid';
 import CandleAcademy from '@/components/CandleAcademy';
 import About from '@/components/About';
-import Reviews from '@/components/Reviews';
 import Footer from '@/components/Footer';
 import CartDrawer from '@/components/CartDrawer';
 import CheckoutModal from '@/components/CheckoutModal';
@@ -21,7 +20,6 @@ export default function Home() {
         <ProductGrid />
         <CandleAcademy />
         <About />
-        <Reviews />
       </main>
       <Footer />
       <CartDrawer />

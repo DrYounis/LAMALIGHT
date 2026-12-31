@@ -14,7 +14,6 @@ const NAV_LINKS = [
   { href: '#shop', en: 'Collection', ar: 'المجموعة' },
   { href: '#academy', en: 'Candle Academy', ar: 'أكاديمية الشموع' },
   { href: '#about', en: 'Our Story', ar: 'قصتنا' },
-  { href: '#reviews', en: 'Reviews', ar: 'آراء العملاء' },
   { href: '#contact', en: 'Contact', ar: 'تواصل معنا' },
 ];
 
