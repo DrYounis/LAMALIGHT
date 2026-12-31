@@ -1,5 +1,5 @@
 /* ================================================================
-   Product & Review Data (Bilingual EN / AR)
+   Product Data (Bilingual EN / AR)
    Prices are VAT-INCLUSIVE (15% Saudi VAT)
    ================================================================ */
 
@@ -26,16 +26,6 @@ export interface Product {
   weightGrams: number;
   badge?: { en: string; ar: string };
   notes: ScentNotes;
-}
-
-export interface Review {
-  text: string;
-  textAr: string;
-  author: string;
-  authorAr: string;
-  city: string;
-  cityAr: string;
-  stars: number;
 }
 
 export const PRODUCTS: Product[] = [
@@ -168,35 +158,5 @@ export const PRODUCTS: Product[] = [
       heart: { en: 'Damask Rose & Oud Wood', ar: 'ورد دمشقي وخشب العود' },
       base: { en: 'Golden Amber & Honey', ar: 'عنبر ذهبي وعسل' },
     },
-  },
-];
-
-export const REVIEWS: Review[] = [
-  {
-    text: 'The Rose Bouquet Candle is absolutely stunning. It became the centerpiece of my dinner table — everyone asked where I got it.',
-    textAr: 'شمعة باقة الورد رائعة فعلًا، أصبحت القطعة الأجمل على طاولة العشاء وكل الضيوف سألوا عنها.',
-    author: 'Noura A.',
-    authorAr: 'نورة ع.',
-    city: 'Riyadh',
-    cityAr: 'الرياض',
-    stars: 5,
-  },
-  {
-    text: 'Finally, a candle brand that understands subtlety. My personalized candle with the brass name tag was the perfect gift.',
-    textAr: 'أخيرًا علامة شموع تفهم الهدوء والرقي. الشمعة المحفورة بالاسم كانت أجمل هدية قدّمتها.',
-    author: 'Khalid S.',
-    authorAr: 'خالد س.',
-    city: 'Jeddah',
-    cityAr: 'جدة',
-    stars: 5,
-  },
-  {
-    text: "I ordered the Luxury Gift Box for my sister's birthday. The unboxing was an experience in itself — beautifully packaged with dried flowers.",
-    textAr: 'طلبت صندوق الهدية الفاخر ليوم ميلاد أختي، وتجربة فتح الصندوق مع الزهور المجففة كانت ساحرة بحق.',
-    author: 'Reem M.',
-    authorAr: 'ريم م.',
-    city: 'Hail',
-    cityAr: 'حائل',
-    stars: 5,
   },
 ];
